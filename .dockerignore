@@ -1,0 +1,23 @@
+# Ignore Python cache and local environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv*/
+.env
+
+# VS Code and OS files
+.vscode/
+.DS_Store
+
+# Git and logs
+.git/
+.gitignore
+*.log
+
+# Local DB and media/static (if any)
+simple_lms/db.sqlite3
+media/
+static/
